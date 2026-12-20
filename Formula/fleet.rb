@@ -1,21 +1,21 @@
 class Fleet < Formula
   desc "fleet command-line tool, local API server and MCP server"
   homepage "https://github.com/pesnik/fleet"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/pesnik/fleet/releases/download/v0.3.0/fleet-aarch64-apple-darwin.tar.xz"
-      sha256 "08fdd15043d3de8d6312d1785c2e31875cfcc58611cdeeefe551fa6579b25cc3"
+      url "https://github.com/pesnik/fleet/releases/download/v0.4.0/fleet-aarch64-apple-darwin.tar.xz"
+      sha256 "19501648cfbde8d38e977cfed7586ef2d3c8ffec2c83a6ee0405e9847988c998"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/pesnik/fleet/releases/download/v0.3.0/fleet-x86_64-apple-darwin.tar.xz"
-      sha256 "9e95ffd83ef0db8dcaa6183fcd4bec17e799251c597f90e86adce625018a9b3f"
+      url "https://github.com/pesnik/fleet/releases/download/v0.4.0/fleet-x86_64-apple-darwin.tar.xz"
+      sha256 "73a446474970ce9f63277c868c0376cb1b830d0f0d4074ca40897676d190d178"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/pesnik/fleet/releases/download/v0.3.0/fleet-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c21329100fb68535973c425e91eeb5c35c3149b9f7aa2f7e2c75012f004fa557"
+      url "https://github.com/pesnik/fleet/releases/download/v0.4.0/fleet-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9d025d5fd12bddc1d5adc91437193c402f853b8d2c523d98924836a387dc1d34"
     end
   end
   license "Apache-2.0"
