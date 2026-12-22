@@ -1,21 +1,21 @@
 class FleetTray < Formula
   desc "fleet menu bar / tray client: shows account limits from `fleet status --json`"
   homepage "https://github.com/pesnik/fleet"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/pesnik/fleet/releases/download/v0.5.0/fleet-tray-aarch64-apple-darwin.tar.xz"
-      sha256 "25daa9c4a62290df586c823aac2a31fe16e3a5ce6f1faf6ec88c56c309854d39"
+      url "https://github.com/pesnik/fleet/releases/download/v0.6.0/fleet-tray-aarch64-apple-darwin.tar.xz"
+      sha256 "e85756518d898e019b202e1cda3f90c340c1600e7723a20a1bcc10cc074c1caf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/pesnik/fleet/releases/download/v0.5.0/fleet-tray-x86_64-apple-darwin.tar.xz"
-      sha256 "e6b2b96680e89b947e39b676b0087cb64dfb1817799b75197e8801d5a65e42fb"
+      url "https://github.com/pesnik/fleet/releases/download/v0.6.0/fleet-tray-x86_64-apple-darwin.tar.xz"
+      sha256 "b2d66907ff0ad4ea15f7750e0ea0146f476f0d1bbdf7368340f77159f3d6961f"
     end
   end
   if OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/pesnik/fleet/releases/download/v0.5.0/fleet-tray-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0a46634976354a9015fcab98443256bacac21a05b1fc01a9fadb25072d22d88b"
+      url "https://github.com/pesnik/fleet/releases/download/v0.6.0/fleet-tray-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a305156782c6454b9d2a1e16772af4508e05727124de2f54d33755f14d62761e"
     end
   end
   license "Apache-2.0"
